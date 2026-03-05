@@ -7,6 +7,8 @@ main:
     # Allocate an array of size 10
     li a0 40   # 10 ints, 4 bytes each
     jal malloc # malloc is defined in utils.s
+    #定义指针
+    mv s0 a0
     mv t0 a0   # the pointer is returned in a0
 
     # Fill the array with 0's
@@ -20,10 +22,17 @@ loop:
     addi t1 t1 1
     # Increment the pointer
     addi t0 t0 4
+    
     # Check if we are done
     # If not, loop
-    bge t2 t1 loop
+    #这里要改成blt,之前是bge,bge是大于等于，blt是小于等于
+    blt t2 t1 loop
+    #这里也是定义指针
+    mv a0 s0
+    #跳转到free，然后执行之后回到这里
+    jal ra free
 
     # Exit the program
+    
     li a0 0
     jal exit
