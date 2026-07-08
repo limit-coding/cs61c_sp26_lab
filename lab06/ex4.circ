@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<project source="3.8.0-61c.c58792e" version="1.0">
-  This file is intended to be loaded by Logisim-evolution v3.8.0-61c.c58792e(https://github.com/61c-teach/logisim-evolution).
+<project source="3.8.0-61c.f1d5ac0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.8.0-61c.f1d5ac0(https://github.com/61c-teach/logisim-evolution).
 
   <lib desc="#Wiring" name="0">
     <tool name="Splitter">
@@ -104,5 +104,44 @@
       <a name="output" val="true"/>
       <a name="width" val="8"/>
     </comp>
+    <comp lib="3" loc="(290,120)" name="Multiplier"/>
+    <comp lib="3" loc="(530,140)" name="Adder"/>
+    <comp lib="4" loc="(360,80)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp lib="4" loc="(610,130)" name="Register">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(170,150)" to="(220,150)"/>
+    <wire from="(170,210)" to="(290,210)"/>
+    <wire from="(170,90)" to="(220,90)"/>
+    <wire from="(220,110)" to="(250,110)"/>
+    <wire from="(220,130)" to="(220,150)"/>
+    <wire from="(220,130)" to="(250,130)"/>
+    <wire from="(220,90)" to="(220,110)"/>
+    <wire from="(290,120)" to="(330,120)"/>
+    <wire from="(290,210)" to="(290,270)"/>
+    <wire from="(290,210)" to="(320,210)"/>
+    <wire from="(290,270)" to="(400,270)"/>
+    <wire from="(320,150)" to="(320,210)"/>
+    <wire from="(320,150)" to="(360,150)"/>
+    <wire from="(330,110)" to="(330,120)"/>
+    <wire from="(330,110)" to="(360,110)"/>
+    <wire from="(400,200)" to="(400,270)"/>
+    <wire from="(400,200)" to="(610,200)"/>
+    <wire from="(420,110)" to="(460,110)"/>
+    <wire from="(450,150)" to="(450,260)"/>
+    <wire from="(450,150)" to="(490,150)"/>
+    <wire from="(450,260)" to="(730,260)"/>
+    <wire from="(460,110)" to="(460,130)"/>
+    <wire from="(460,130)" to="(490,130)"/>
+    <wire from="(530,140)" to="(560,140)"/>
+    <wire from="(560,140)" to="(560,160)"/>
+    <wire from="(560,160)" to="(610,160)"/>
+    <wire from="(670,160)" to="(730,160)"/>
+    <wire from="(730,160)" to="(730,260)"/>
+    <wire from="(730,160)" to="(770,160)"/>
+    <wire from="(770,130)" to="(770,160)"/>
+    <wire from="(770,130)" to="(810,130)"/>
   </circuit>
 </project>

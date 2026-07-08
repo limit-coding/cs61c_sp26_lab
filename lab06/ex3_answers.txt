@@ -1,1 +1,15 @@
-1. 
+1. 125
+
+Register CLK-to-Q = 10ns
+Multiplier = 60ns
+Adder = 45ns
+Register setup time = 10ns
+
+输入寄存器
+  -> CLK-to-Q 10ns
+  -> multiplier 60ns
+  -> adder 45ns
+  -> setup time 10ns
+  -> 目标寄存器
+
+  10 + 60 + 45 + 10 = 125
